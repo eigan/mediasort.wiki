@@ -31,5 +31,11 @@ Probably already installed, but you will have to enable it if this command gives
 php -i | grep exif
 ```
 
-Look for `;extension=exif.so` in your php.ini file and remove the semicolon.
+If not installed, add `extension=exif.so` to your `.ini` file.
+See this directory for a file:
+
+```
+php -i | grep "Scan this dir for additional .ini files"
+```
+Our create your own .ini file in that directory.
 
