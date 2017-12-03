@@ -1,1 +1,3 @@
 - [Installation](https://github.com/eigan/mediasort/wiki/Installation) 
+  - [Synology](https://github.com/eigan/mediasort/wiki/Synology) 
+  - [From source](https://github.com/eigan/mediasort/wiki/Build-from-source) 
