@@ -1,0 +1,32 @@
+## Download
+
+#### From github
+See the [releases page](https://github.com/eigan/mediasort/releases).
+
+#### Package manager
+- Aur
+
+
+## Requirements
+
+### PHP 7
+```
+php -v
+```
+
+### Phar
+Probably already installed, but some setups doesn't have it, like Synology _(see installation instructions)_.
+
+```
+php -i | grep "Phar-based phar archives => enabled"
+```
+
+### Exif
+Probably already installed, but you will have to enable it if this command gives no output:
+
+```
+php -i | grep exif
+```
+
+Look for `;extension=exif.so` in your php.ini file and remove the semicolon.
+
