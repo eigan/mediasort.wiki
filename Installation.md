@@ -18,7 +18,7 @@ php -v
 ```
 
 ### Phar
-Probably already installed, but some setups doesn't have it, like Synology _(see installation instructions)_.
+Probably already installed, but some setups doesn't have it, like Synology _([see installation instructions](https://github.com/eigan/mediasort/wiki/Synology))_.
 
 ```
 php -i | grep "Phar-based phar archives => enabled"
