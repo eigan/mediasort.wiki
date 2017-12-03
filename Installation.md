@@ -4,7 +4,7 @@
 See the [releases page](https://github.com/eigan/mediasort/releases).
 
 #### Package manager
-- Aur
+- [Aur](https://aur.archlinux.org/packages/mediasort/)
 
 
 ## Requirements
