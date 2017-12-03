@@ -1,1 +1,1 @@
-Welcome to the mediasort wiki!
+- [Installation](https://github.com/eigan/mediasort/wiki/Installation) 
