@@ -5,9 +5,12 @@ See the [releases page](https://github.com/eigan/mediasort/releases).
 
 #### Package manager
 - [Aur](https://aur.archlinux.org/packages/mediasort/)
-
+- [Composer](https://packagist.org/packages/eigan/mediasort) `composer global require eigan/mediasort`
 
 ## Requirements
+
+### Linux
+Currently not tested on Mac and Windows, but please try it out.
 
 ### PHP 7
 ```
